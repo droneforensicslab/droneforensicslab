@@ -1,16 +1,32 @@
-## Hi there 👋
+# 無人機鑑識實驗室
+### Drone Forensics Lab
 
-<!--
-**droneforensicslab/droneforensicslab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**先有趣、再有料、然後變厲害。**
 
-Here are some ideas to get you started:
+用雷達、故事與可重複練習，推廣台灣正在成形的無人機鑑識。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+網站：https://droneforensicslab.dpdns.org
+
+## 我們在做什麼
+無人機掉下來，第一件事不是撿起來。我們把航管故事、公開 ADS-B、OSINT 查證與飛行紀錄判讀，做成學生看得懂、玩得到、練得會的工具與案例。
+
+## 第一季
+- EP01 天空不能倒退：即時航班雷達與最後三分鐘推理
+- EP02 台灣的天空，正在等它的下一隻海豚：Eurocat、ATMS 與小說原型查證
+- EP03 這張照片，到底在哪裡拍的？地理定位練習
+- EP04 影片上傳時間，不等於拍攝時間：時間查證
+- EP05 只看一眼，你認得出這台無人機嗎？機型辨識
+
+## 證據語塊
+來源 → 時間 → 地點 → 機型
+事實 ≠ 推論 ≠ 未知
+航跡 + 告警 + 時間點 = 可以重建的故事
+
+## 原則
+- 只使用公開、合成或已授權資料
+- 不公開個人資料，不人肉搜索
+- 結論強度跟證據強度一致
+- 公開 ADS-B 覆蓋不完整，不作導航或官方航管依據
+- 小編製作；實驗室／學會主持人需由大學教授擔任
+
+**天空不能倒退，但證據可以倒帶。**
